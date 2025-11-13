@@ -1,0 +1,223 @@
+/* lahatan */
+body {
+    font-family: 'Montserrat' , Sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center;
+    margin-top: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #333;
+}
+/* nav-bar */
+.navbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  padding: 5px 20px;
+  height: 60px;
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto; /* keeps it stuck to the right */
+}
+#menu-toggle {
+    font-size: 28px;
+    cursor: pointer;
+    padding: 5px 10px;
+    background: transparent;
+    color: black;
+    user-select: none;
+    border-radius: 6px;
+    position: relative;
+    z-index: 1100;
+}
+
+#menu-toggle:hover {
+    background-color: #f2f2f2;
+}
+
+/* Floating card (mini sidebar) */
+#sidebar-card {
+    position: absolute;
+    top: 50px;        /* below navbar */
+    right: 0;
+    width: 180px;     /* small card width */
+    background-color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    display: none;    /* hidden by default */
+    flex-direction: column;
+    padding: 10px;
+    gap: 10px;
+    z-index: 1050;
+}
+
+#sidebar-card.show {
+    display: flex;    /* visible when active */
+}
+
+.btnn {
+    display: block;
+    padding: 8px 12px;
+    background-color: #838383; 
+    color: white;
+    border-radius: 6px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btnn:hover {
+    background-color: #333;
+}
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.nav-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.nav-center a {
+  text-decoration: none;
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.btnn {
+  display: inline-block;
+  padding: 5px 20px;
+  background-color: #585858;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+.nav-right span {
+  color: #fff;
+  margin-right: 15px;
+  font-weight: 600;
+}
+.btn {
+    display: inline-block;          
+    padding: 10px 20px;             
+    background-color: #007bff;     
+    color: white;                 
+    border: none;                 
+    border-radius: 5px;           
+    text-decoration: none;       
+    font-weight: bold;
+    cursor: pointer;                
+}
+
+.btn:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+.hero-header {
+    color: white;
+    text-shadow: #333;
+    margin: 0 auto;
+    text-align: left;
+    padding: 180px 20px;
+    background: url("headerbackground.jpg") no-repeat center center fixed;
+    background-size: 100% auto;
+}
+.intro-section {
+    text-align: center;
+    text-decoration: bold;
+    padding: 40px ;
+    
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px; 
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px ;
+}
+
+.feature {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.feature img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.feature h3 {
+  font-size: 1.5rem;
+  margin-top: 10px;
+  color: #333;
+}
+
+.feature p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+
+/* Center the last (5th) feature */
+.feature:nth-child(5) {
+  grid-column: 1 / -1; /* span across both columns */
+  justify-self: center; /* center horizontally */
+  max-width: 500px;
+}
+.footer {
+    text-align: center;
+    padding: 30px;
+    background: #333;
+    color: white;
+    margin: 0px;
+    
+
+}

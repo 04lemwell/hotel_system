@@ -1,0 +1,208 @@
+/* lahatan */
+body {
+    font-family: 'Montserrat' , Sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+header {
+    text-align: center;
+    margin-top: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #333;
+}
+/* nav-bar */
+.navbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  padding: 5px 20px;
+  height: 60px;
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto; /* keeps it stuck to the right */
+}
+#menu-toggle {
+    font-size: 28px;
+    cursor: pointer;
+    padding: 5px 10px;
+    background: transparent;
+    color: black;
+    user-select: none;
+    border-radius: 6px;
+    position: relative;
+    z-index: 1100;
+}
+
+#menu-toggle:hover {
+    background-color: #f2f2f2;
+}
+
+/* Floating card (mini sidebar) */
+#sidebar-card {
+    position: absolute;
+    top: 50px;        /* below navbar */
+    right: 0;
+    width: 180px;     /* small card width */
+    background-color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    display: none;    /* hidden by default */
+    flex-direction: column;
+    padding: 10px;
+    gap: 10px;
+    z-index: 1050;
+}
+
+#sidebar-card.show {
+    display: flex;    /* visible when active */
+}
+
+.btnn {
+    display: block;
+    padding: 8px 12px;
+    background-color: #838383; 
+    color: white;
+    border-radius: 6px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btnn:hover {
+    background-color: #333;
+}
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.nav-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.nav-center a {
+  text-decoration: none;
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.btnn {
+  display: inline-block;
+  padding: 5px 20px;
+  background-color: #585858;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+/* room */
+.rooms-section {
+    background: url("bookingbackground.jpg") no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    padding: 40px 0;
+    width: 100%;
+}
+.rooms-header {
+    text-align: center;
+    color: white;
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+.rooms {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 40px 0;
+}
+
+.room-card {
+    background: rgba(0, 0, 0, 0.7); /* Dark translucent background */
+    backdrop-filter: blur(10px); /* Glass effect */
+    border-radius: 15px;
+    padding: 30px 20px;
+    width: 300px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.room-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+}
+
+.room-header h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.room-header p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #ffd700; /* gold color for price */
+}
+
+.room-features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.room-features li {
+    margin: 8px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #ffd700; /* gold */
+    color: #000;
+    border-radius: 10px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.btn:hover {
+    background-color: #ffb700;
+    transform: scale(1.05);
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: white;
+}

@@ -1,0 +1,112 @@
+ body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 20px;
+    }
+  .navbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  padding: 5px 20px;
+  height: 60px;
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto; /* keeps it stuck to the right */
+}
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nav-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+a.btn, button.btn {
+  display: inline-block;  
+  padding: 5px 15px;      
+  background-color: #585858; 
+  color: white;              
+  border: none;              /* removes button default border */
+  border-radius: 5px;           
+  cursor: pointer;           
+  text-decoration: none;    
+  font-family: inherit;    
+  font-size: inherit;      
+  text-align: center;        
+}
+
+.btnn {
+  display: inline-block;
+  padding: 5px 20px;
+  background-color: #585858;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+  
+}
+.nav-right span {
+  color: #fff;
+  margin-right: 15px;
+  font-weight: 600;
+}
+
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: white;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #333;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+
+    .back {
+      display: block;
+      margin: 20px auto;
+      text-align: center;
+    }
+
+    .back a {
+      text-decoration: none;
+      background: #333;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+    }
+
+    .back a:hover {
+      background: #555;
+    }
